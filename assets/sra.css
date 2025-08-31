@@ -1,0 +1,20 @@
+.sra-widget {
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 8px;
+  max-width: 640px;
+}
+.sra-messages {
+  min-height: 120px;
+  max-height: 360px;
+  overflow-y: auto;
+  margin-bottom: 8px;
+}
+.sra-msg { margin: 8px 0; }
+.sra-msg.user { text-align: right; }
+.sra-msg.assistant { text-align: left; }
+.sra-form { display: flex; gap: 8px; }
+.sra-form input { flex: 1; padding: 8px; }
+.sra-form button { padding: 8px 12px; }
+
+
